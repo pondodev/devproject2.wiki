@@ -11,7 +11,7 @@ This is a project done for the unit Development Project 2 at Swinburne Universit
 
 ## Index
 
-* More pages coming soon!
+* [[How to Contribute|Contributing]]
 
 ## Our Project
 
